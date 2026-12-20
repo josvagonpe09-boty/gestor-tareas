@@ -1,0 +1,3 @@
+Módulo de inicio de sesión
+
+Esta funcionalidad permitirá identificar al usuario antes de acceder al gestor.
