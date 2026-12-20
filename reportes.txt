@@ -1,0 +1,3 @@
+Módulo de reportes
+
+Esta funcionalidad permitirá resumir las tareas completadas y pendientes.

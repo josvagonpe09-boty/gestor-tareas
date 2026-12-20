@@ -1,5 +1,4 @@
-\# Gestor de tareas con inicio de sesión
-
+# Gestor de tareas: inicio de sesión y reportes
 
 
 Proyecto sencillo para organizar tareas pendientes.
